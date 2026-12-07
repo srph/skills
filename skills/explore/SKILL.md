@@ -19,6 +19,12 @@ Create one polished, interactive HTML page showing several design variations for
 - New app with a reference: use the reference as the style guide unless told otherwise.
 - New app without a reference: offer distinct style directions to choose from.
 
+## References
+
+- If a design-reference tool is available (e.g. Mobbin), search it for the pattern before sketching: screens for components and pages, flows for multi-step tasks, sections for page slices.
+- Use what you find to widen the variations, not to copy them. Reference findings go in chat, not on the page.
+- If none is available, skip this. Don't ask the user for references.
+
 ## Axes
 
 Layout, treatment, density, motion, copy. Vary the two or three that matter for this prompt, inside the style chosen above.
